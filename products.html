@@ -80,29 +80,48 @@
 </article>
 
 
-      <!-- PRODUCT 2 -->
-      <article class="card product-clickable"
-        onclick="openProductModal(this)"
-        data-title="BLUEBERRY BOUNCE GENTLE CLEANSER"
-        data-reviews="1,840"
-        data-desc="A gentle daily cleanser that removes makeup, sunscreen, and impurities without stripping the skin. Blueberry extract and hyaluronic acid help leave skin feeling soft and hydrated."
-        data-for="Dullness, Dehydration, and Daily Cleansing"
-        data-img="images/blueberryCleanser-2.avif"
-        data-price-full="34"
-        data-price-mini="18"
-        data-price-jumbo="48"
-        data-cart-count="24">
+     
+<!-- PRODUCT 2 -->
+<article class="card product-clickable"
+  data-title="BLUEBERRY BOUNCE GENTLE CLEANSER"
+  data-reviews="1,840"
+  data-desc="A gentle daily cleanser that removes makeup, sunscreen, and impurities without stripping the skin. Blueberry extract and hyaluronic acid help leave skin feeling soft and hydrated."
+  data-for="Dullness, Dehydration, and Daily Cleansing"
+  data-img="images/blueberryCleanser-2.avif"
+  data-price-full="34"
+  data-price-mini="18"
+  data-price-jumbo="48"
+  data-cart-count="24">
+
   <div class="product-images">
-  <img src="images/blueberryCleanser-2.avif" alt="Blueberry Cleanser">
-  <img src="images/blueberryCleanser-1.avif" alt="Blueberry Cleanser alternate view">
-  <img src="images/blueberryCleanser-3.jpg" alt="Blueberry Cleanser texture">
-</div>       
-        <div>
-          <h3>Blueberry Bounce Gentle Cleanser</h3>
-          <p>A refreshing cleanser that removes impurities while maintaining hydration.</p>
-          <p class="price">$34.00</p>
-        </div>
-      </article>
+    <img src="images/blueberryCleanser-2.avif" alt="Blueberry Cleanser">
+    <img src="images/blueberryCleanser-1.avif" alt="Blueberry Cleanser alternate view">
+    <img src="images/blueberryCleanser-3.jpg" alt="Blueberry Cleanser texture">
+  </div>
+
+  <div>
+    <h3>Blueberry Bounce Gentle Cleanser</h3>
+    <p>A refreshing cleanser that removes impurities while maintaining hydration.</p>
+    <p class="price">$34.00</p>
+  </div>
+
+  <div class="product-purchase">
+    <label for="blueberry-size">Choose size:</label>
+    <select id="blueberry-size" class="product-size">
+      <option value="mini">Mini — $18.00</option>
+      <option value="full" selected>Full Size — $34.00</option>
+      <option value="jumbo">Jumbo — $48.00</option>
+    </select>
+
+    <button type="button" class="add-to-cart">
+      Add to Bag
+    </button>
+
+    <p class="cart-message" aria-live="polite"></p>
+  </div>
+
+</article>
+
 
       <!-- PRODUCT 3 -->
       <article class="card product-clickable"
