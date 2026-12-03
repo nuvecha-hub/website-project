@@ -112,3 +112,34 @@ document.addEventListener("keydown", event => {
     if (modal) modal.remove();
   }
 });
+// Product image switching based on cursor position
+
+document.querySelectorAll('.product-images').forEach(gallery => {
+  const images = gallery.querySelectorAll('img');
+
+  if (images.length === 0) return;
+
+  // Show the first image by default
+  images[0].classList.add('is-active');
+
+  gallery.addEventListener('mousemove', function(event) {
+    const rect = gallery.getBoundingClientRect();
+    const mouseX = event.clientX - rect.left;
+    const sectionWidth = rect.width / images.length;
+
+    let activeIndex = Math.floor(mouseX / sectionWidth);
+
+    activeIndex = Math.min(activeIndex, images.length - 1);
+
+    images.forEach((img, index) => {
+      img.classList.toggle('is-active', index === activeIndex);
+    });
+  });
+
+  // Return to the first image when cursor leaves
+  gallery.addEventListener('mouseleave', function() {
+    images.forEach((img, index) => {
+      img.classList.toggle('is-active', index === 0);
+    });
+  });
+});
