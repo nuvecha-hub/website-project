@@ -557,3 +557,63 @@ footer {
         height: 280px;
     }
 }
+
+/* Product image slideshow on hover */
+
+.product-images {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+}
+
+.product-images img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: productSlideshow 6s infinite;
+}
+
+.product-images img:first-child {
+  opacity: 1;
+}
+
+.product-images:hover img {
+  animation-play-state: running;
+}
+
+.product-images:not(:hover) img {
+  animation: none;
+}
+
+.product-images:not(:hover) img:first-child {
+  opacity: 1;
+}
+
+.product-images:not(:hover) img:not(:first-child) {
+  opacity: 0;
+}
+
+.product-images img:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.product-images img:nth-child(2) {
+  animation-delay: 2s;
+}
+
+.product-images img:nth-child(3) {
+  animation-delay: 4s;
+}
+
+@keyframes productSlideshow {
+  0%, 30% {
+    opacity: 1;
+  }
+  36%, 100% {
+    opacity: 0;
+  }
+}
