@@ -310,7 +310,7 @@ footer {
     flex-direction: column;
     align-items: flex-start;
   }
-
+}
 
 /* ==============================
    CONTACT PAGE
@@ -556,5 +556,4 @@ footer {
     .map-frame {
         height: 280px;
     }
-}
 }
