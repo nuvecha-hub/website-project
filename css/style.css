@@ -206,11 +206,13 @@ h1, h2, h3 {
 
 .card img {
   width: 100%;
-  height: 260px;             /* Slightly taller box so vertical bottles look great */
-  object-fit: contain;       /* Shows the full picture without cropping */
-  background-color: #FAFAFA; /* Optional subtle background behind narrow bottles */
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  background-color: #FFFFFF;
   border-radius: 6px;
   margin-bottom: 1rem;
+}
 }
 
 .card h3 {
