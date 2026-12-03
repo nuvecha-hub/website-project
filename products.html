@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | GLOW RECIPE</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="brand-logo">GLOW RECIPE</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="corporate.html">Corporate</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <form class="search-bar" onsubmit="handleSearch(event)">
+        <input type="text" placeholder="Search skincare...">
+        <button type="submit"><i class="fas fa-search"></i></button>
+      </form>
+      <div class="social-icons">
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="section">
+    <h1 class="section-title">Full Skincare Catalog</h1>
+    <p class="section-subtitle">Click any product to view details, select sizes, and add to bag.</p>
+
+    <div class="grid-3">
+      <article class="card product-clickable"
+        onclick="openProductModal(this)"
+        data-title="WATERMELON GLOW NIACINAMIDE DEW DROPS"
+        data-reviews="2,373"
+        data-desc="An award-winning serum for every step of your routine. Use as your AM & PM glow-boosting serum or under makeup for instant radiance and brighter skin over time."
+        data-for="Dark Spots, Dryness, Uneven Texture, and Dullness"
+        data-img="product 1.png"
+        data-price-full="36"
+        data-price-mini="20"
+        data-price-jumbo="54"
+        data-cart-count="19">
+        <img src="product 1.png" alt="Watermelon Glow Dew Drops">
+        <div>
+          <h3>Watermelon Glow Niacinamide Dew Drops</h3>
+          <p>Intense moisture replenishment with Niacinamide + Watermelon Extract.</p>
+          <p class="price">$36.00</p>
+        </div>
+      </article>
+
+      <article class="card product-clickable"
+        onclick="openProductModal(this)"
+        data-title="OAT & CERAMIDE CLOUD CREAM"
+        data-reviews="1,420"
+        data-desc="Rich yet breathable moisturizer that calms redness and locks in moisture for 24 hours with colloidal oatmeal and 5 barrier-supporting ceramides."
+        data-for="Dryness, Sensitivity, Redness, and Damaged Barrier"
+        data-img="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80"
+        data-price-full="42"
+        data-price-mini="22"
+        data-price-jumbo="62"
+        data-cart-count="27">
+        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80" alt="Ceramide Cream">
+        <div>
+          <h3>Oat & Ceramide Cloud Cream</h3>
+          <p>Restores compromised skin barriers with colloidal oatmeal and 5 ceramides.</p>
+          <p class="price">$42.00</p>
+        </div>
+      </article>
+
+      <article class="card product-clickable"
+        onclick="openProductModal(this)"
+        data-title="CHAMOMILE VELVET CLEANSER"
+        data-reviews="984"
+        data-desc="Soothing pH-balanced non-foaming milk wash that gently melts away daily impurities and makeup without stripping natural lipids."
+        data-for="Sensitivity, Dryness, and Tightness"
+        data-img="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80"
+        data-price-full="26"
+        data-price-mini="15"
+        data-price-jumbo="39"
+        data-cart-count="14">
+        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80" alt="Chamomile Cleanser">
+        <div>
+          <h3>Chamomile Velvet Cleanser</h3>
+          <p>Soothing non-foaming milk wash for morning and evening cleansing.</p>
+          <p class="price">$26.00</p>
+        </div>
+      </article>
+
+      <article class="card product-clickable"
+        onclick="openProductModal(this)"
+        data-title="NIACINAMIDE 5% BALANCING DROPS"
+        data-reviews="1,812"
+        data-desc="Lightweight balancing serum that refines pore appearance, visibly evens skin tone, and regulates excess sebum production."
+        data-for="Enlarged Pores, Excess Oil, and Uneven Tone"
+        data-img="https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&q=80"
+        data-price-full="31"
+        data-price-mini="18"
+        data-price-jumbo="46"
+        data-cart-count="22">
+        <img src="https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&q=80" alt="Niacinamide Balancing Drops">
+        <div>
+          <h3>Niacinamide 5% Balancing Drops</h3>
+          <p>Refines pore appearance and regulates excess sebum production.</p>
+          <p class="price">$31.00</p>
+        </div>
+      </article>
+
+      <article class="card product-clickable"
+        onclick="openProductModal(this)"
+        data-title="INVISIBLE ZINC MINERAL SPF 50"
+        data-reviews="1,105"
+        data-desc="Broad-spectrum UVA/UVB daily sunscreen formulated with non-nano zinc oxide and soothing botanical extracts for a dewy finish with zero white cast."
+        data-for="Sun Protection, Dullness, and Dehydration"
+        data-img="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=600&q=80"
+        data-price-full="36"
+        data-price-mini="20"
+        data-price-jumbo="52"
+        data-cart-count="31">
+        <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=600&q=80" alt="Mineral SPF 50">
+        <div>
+          <h3>Invisible Zinc Mineral SPF 50</h3>
+          <p>Broad-spectrum UVA/UVB protection with zero white cast.</p>
+          <p class="price

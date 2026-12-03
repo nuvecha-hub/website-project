@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | GLOW RECIPE</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="brand-logo">GLOW RECIPE</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="corporate.html">Corporate</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <form class="search-bar" onsubmit="handleSearch(event)">
+        <input type="text" placeholder="Search skincare...">
+        <button type="submit"><i class="fas fa-search"></i></button>
+      </form>
+      <div class="social-icons">
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="section">
+    <h1 class="section-title">Contact Us</h1>
+    <p class="section-subtitle">Questions about ingredients or orders? Our skincare specialists are here to help.</p>
+
+    <div class="grid-2">
+     <!-- Contact Details with Icons + Embedded Map -->
+      <section class="card">
+        <div>
+          <h3>Flagship Studio & Lab</h3>
+          <div class="contact-item" style="margin-top: 1rem;">
+            <i class="fas fa-location-dot"></i>
+            <span>37 West 20th St., Suite 1001, New York, NY 10011</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>(800) 866-1885</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>care@glowrecipe.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <span>10:00 AM to 10:00 PM</span>
+          </div>
+        </div>
+
+        <!-- Embedded Google Map via iframe -->
+        <iframe
+          class="map-frame"
+          src="https://maps.google.com/maps?q=37+West+20th+St,+Suite+1001,+New+York,+NY+10011&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </section>
+
+      <!-- Contact Form -->
+      <section class="card">
+        <h3>Send Us a Message</h3>
+        <form id="contactForm" onsubmit="submitContact(event)" style="margin-top: 1rem;">
+          <div class="form-group">
+            <label for="contactName">Full Name</label>
+            <input type="text" id="contactName" required placeholder="Your full name">
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" required placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label for="contactSubject">Topic</label>
+            <select id="contactSubject">
+              <option value="consultation">Skincare Consultation</option>
+              <option value="order">Order Inquiry</option>
+              <option value="wholesale">Corporate / Wholesale</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" rows="5" required placeholder="How can we help you?"></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+        <!-- This is where the success message with the checkmark will appear -->
+        <div id="contactFeedback" class="result-box"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 GLOW RECIPE. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
