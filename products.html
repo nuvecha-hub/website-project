@@ -123,101 +123,176 @@
 </article>
 
 
-      <!-- PRODUCT 3 -->
-      <article class="card product-clickable"
-        onclick="openProductModal(this)"
-        data-title="PAPAYA SORBET ENZYME CLEANSING BALM"
-        data-reviews="960"
-        data-desc="A nourishing cleansing balm that melts away makeup, sunscreen, and daily buildup. Papaya enzymes help gently exfoliate while leaving skin feeling smooth and comfortable."
-        data-for="Makeup Removal, Uneven Texture, and Dullness"
-        data-img="images/papayaBalm-1.jpeg"
-        data-price-full="32"
-        data-price-mini="18"
-        data-price-jumbo="46"
-        data-cart-count="16">
- <div class="product-images">
-  <img src="images/papayaBalm-1.jpeg" alt="Papaya Cleanser">
-  <img src="images/papayaBalm-2.jpg" alt="Papaya Cleanser alternate view">
-  <img src="images/papayaBalm-3.webp" alt="Papaya Cleanser texture">
-</div>               
-        <div>
-          <h3>Papaya Sorbet Enzyme Cleansing Balm</h3>
-          <p>A soft cleansing balm that melts away makeup and sunscreen.</p>
-          <p class="price">$32.00</p>
-        </div>
-      </article>
+     
+<!-- PRODUCT 3 -->
+<article class="card product-clickable"
+  data-title="PAPAYA SORBET ENZYME CLEANSING BALM"
+  data-reviews="960"
+  data-desc="A nourishing cleansing balm that melts away makeup, sunscreen, and daily buildup. Papaya enzymes help gently exfoliate while leaving skin feeling smooth and comfortable."
+  data-for="Makeup Removal, Uneven Texture, and Dullness"
+  data-img="images/papayaBalm-1.jpeg"
+  data-price-full="32"
+  data-price-mini="18"
+  data-price-jumbo="46"
+  data-cart-count="16">
 
-      <!-- PRODUCT 4 -->
-      <article class="card product-clickable"
-        onclick="openProductModal(this)"
-        data-title="PLUM PLUMP HYALURONIC CREAM"
-        data-reviews="2,105"
-        data-desc="A lightweight yet deeply hydrating moisturizer formulated with hyaluronic acid and plum. It helps replenish moisture, improve the appearance of fine lines, and leave skin looking plump."
-        data-for="Dehydration, Fine Lines, and Dryness"
-        data-img="images/plum_1.avif"
-        data-price-full="42"
-        data-price-mini="22"
-        data-price-jumbo="62"
-        data-cart-count="29">
- <div class="product-images">
-  <img src="images/plum_1.avif" alt="Plum Cream">
-  <img src="images/plum_2.avif" alt="Plum Cream alternate view">
-  <img src="images/plum_3.jpg" alt="Plum Cream texture"> 
- </div>  
-   <div>
-          <h3>Plum Plump Hyaluronic Cream</h3>
-          <p>A hydrating moisturizer that helps skin look plump and smooth.</p>
-          <p class="price">$42.00</p>
-        </div>
-      </article>
+  <div class="product-images">
+    <img src="images/papayaBalm-1.jpeg" alt="Papaya Cleanser">
+    <img src="images/papayaBalm-2.jpg" alt="Papaya Cleanser alternate view">
+    <img src="images/papayaBalm-3.webp" alt="Papaya Cleanser texture">
+  </div>
 
-      <!-- PRODUCT 5 -->
-      <article class="card product-clickable"
-        onclick="openProductModal(this)"
-        data-title="WATERMELON GLOW PINK JUICE OIL-FREE MOISTURIZER"
-        data-reviews="1,760"
-        data-desc="A lightweight, oil-free gel moisturizer that delivers refreshing hydration without a heavy feeling. Watermelon extract and hyaluronic acid help keep skin soft, smooth, and dewy."
-        data-for="Combination Skin, Excess Oil, and Dehydration"
-        data-img="images/water_1.jpg"
-        data-price-full="39"
-        data-price-mini="22"
-        data-price-jumbo="56"
-        data-cart-count="31">
- <div class="product-images">
-  <img src="images/water_1.jpg" alt="Watermelon Cream">
-  <img src="images/water_2.jpeg" alt="Watermelon Cream alternate view">
-  <img src="images/water_3.avif" alt="Watermelon Cream texture">
-</div>               
-        <div>
-          <h3>Watermelon Glow Pink Juice Oil-Free Moisturizer</h3>
-          <p>A refreshing, lightweight gel moisturizer for a dewy finish.</p>
-          <p class="price">$39.00</p>
-        </div>
-      </article>
+  <div>
+    <h3>Papaya Sorbet Enzyme Cleansing Balm</h3>
+    <p>A soft cleansing balm that melts away makeup and sunscreen.</p>
+    <p class="price">$32.00</p>
+  </div>
 
-      <!-- PRODUCT 6 -->
-      <article class="card product-clickable"
-        onclick="openProductModal(this)"
-        data-title="BANANA SOUFFLE MOISTURE CREAM"
-        data-reviews="1,320"
-        data-desc="A soothing daily moisturizer with a lightweight, soufflé-like texture. Formulated with banana, magnesium, and turmeric to help calm and hydrate the skin."
-        data-for="Dryness, Sensitivity, and Redness"
-        data-img="images/ban_1.avif"
-        data-price-full="39"
-        data-price-mini="21"
-        data-price-jumbo="55"
-        data-cart-count="21">
- <div class="product-images">
-  <img src="images/ban_1.avif" alt="Banana Cream">
-  <img src="images/ban_3.avif" alt="Banana Cream alternate view">
-  <img src="images/ban_3.jpg" alt="Banana Cream texture">
-</div>               
-        <div>
-          <h3>Banana Souffle Moisture Cream</h3>
-          <p>A lightweight, soothing cream that hydrates and comforts the skin.</p>
-          <p class="price">$39.00</p>
-        </div>
-      </article>
+  <div class="product-purchase">
+    <label for="papaya-size">Choose size:</label>
+    <select id="papaya-size" class="product-size">
+      <option value="mini">Mini — $18.00</option>
+      <option value="full" selected>Full Size — $32.00</option>
+      <option value="jumbo">Jumbo — $46.00</option>
+    </select>
+
+    <button type="button" class="add-to-cart">
+      Add to Bag
+    </button>
+
+    <p class="cart-message" aria-live="polite"></p>
+  </div>
+
+</article>
+
+
+     
+<!-- PRODUCT 4 -->
+<article class="card product-clickable"
+  data-title="PLUM PLUMP HYALURONIC CREAM"
+  data-reviews="2,105"
+  data-desc="A lightweight yet deeply hydrating moisturizer formulated with hyaluronic acid and plum. It helps replenish moisture, improve the appearance of fine lines, and leave skin looking plump."
+  data-for="Dehydration, Fine Lines, and Dryness"
+  data-img="images/plum_1.avif"
+  data-price-full="42"
+  data-price-mini="22"
+  data-price-jumbo="62"
+  data-cart-count="29">
+
+  <div class="product-images">
+    <img src="images/plum_1.avif" alt="Plum Cream">
+    <img src="images/plum_2.avif" alt="Plum Cream alternate view">
+    <img src="images/plum_3.jpg" alt="Plum Cream texture">
+  </div>
+
+  <div>
+    <h3>Plum Plump Hyaluronic Cream</h3>
+    <p>A hydrating moisturizer that helps skin look plump and smooth.</p>
+    <p class="price">$42.00</p>
+  </div>
+
+  <div class="product-purchase">
+    <label for="plum-size">Choose size:</label>
+    <select id="plum-size" class="product-size">
+      <option value="mini">Mini — $22.00</option>
+      <option value="full" selected>Full Size — $42.00</option>
+      <option value="jumbo">Jumbo — $62.00</option>
+    </select>
+
+    <button type="button" class="add-to-cart">
+      Add to Bag
+    </button>
+
+    <p class="cart-message" aria-live="polite"></p>
+  </div>
+
+</article>
+
+    
+<!-- PRODUCT 5 -->
+<article class="card product-clickable"
+  data-title="WATERMELON GLOW PINK JUICE OIL-FREE MOISTURIZER"
+  data-reviews="1,760"
+  data-desc="A lightweight, oil-free gel moisturizer that delivers refreshing hydration without a heavy feeling. Watermelon extract and hyaluronic acid help keep skin soft, smooth, and dewy."
+  data-for="Combination Skin, Excess Oil, and Dehydration"
+  data-img="images/water_1.jpg"
+  data-price-full="39"
+  data-price-mini="22"
+  data-price-jumbo="56"
+  data-cart-count="31">
+
+  <div class="product-images">
+    <img src="images/water_1.jpg" alt="Watermelon Cream">
+    <img src="images/water_2.jpeg" alt="Watermelon Cream alternate view">
+    <img src="images/water_3.avif" alt="Watermelon Cream texture">
+  </div>
+
+  <div>
+    <h3>Watermelon Glow Pink Juice Oil-Free Moisturizer</h3>
+    <p>A refreshing, lightweight gel moisturizer for a dewy finish.</p>
+    <p class="price">$39.00</p>
+  </div>
+
+  <div class="product-purchase">
+    <label for="watermelon-size">Choose size:</label>
+    <select id="watermelon-size" class="product-size">
+      <option value="mini">Mini — $22.00</option>
+      <option value="full" selected>Full Size — $39.00</option>
+      <option value="jumbo">Jumbo — $56.00</option>
+    </select>
+
+    <button type="button" class="add-to-cart">
+      Add to Bag
+    </button>
+
+    <p class="cart-message" aria-live="polite"></p>
+  </div>
+
+</article>
+
+
+     
+<!-- PRODUCT 6 -->
+<article class="card product-clickable"
+  data-title="BANANA SOUFFLE MOISTURE CREAM"
+  data-reviews="1,320"
+  data-desc="A soothing daily moisturizer with a lightweight, soufflé-like texture. Formulated with banana, magnesium, and turmeric to help calm and hydrate the skin."
+  data-for="Dryness, Sensitivity, and Redness"
+  data-img="images/ban_1.avif"
+  data-price-full="39"
+  data-price-mini="21"
+  data-price-jumbo="55"
+  data-cart-count="21">
+
+  <div class="product-images">
+    <img src="images/ban_1.avif" alt="Banana Cream">
+    <img src="images/ban_3.avif" alt="Banana Cream alternate view">
+    <img src="images/ban_3.jpg" alt="Banana Cream texture">
+  </div>
+
+  <div>
+    <h3>Banana Souffle Moisture Cream</h3>
+    <p>A lightweight, soothing cream that hydrates and comforts the skin.</p>
+    <p class="price">$39.00</p>
+  </div>
+
+  <div class="product-purchase">
+    <label for="banana-size">Choose size:</label>
+    <select id="banana-size" class="product-size">
+      <option value="mini">Mini — $21.00</option>
+      <option value="full" selected>Full Size — $39.00</option>
+      <option value="jumbo">Jumbo — $55.00</option>
+    </select>
+
+    <button type="button" class="add-to-cart">
+      Add to Bag
+    </button>
+
+    <p class="cart-message" aria-live="polite"></p>
+  </div>
+
+</article>
+
 
     </div>
   </main>
