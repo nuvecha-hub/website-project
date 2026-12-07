@@ -709,3 +709,28 @@ footer {
   font-weight: 600;
   font-size: 1.1rem;
 }
+/* Shopping Bag Navigation Button */
+
+.cart-toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: transparent;
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  padding: 0.45rem 0.85rem;
+  color: #000;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cart-toggle:hover {
+  background: #000;
+  color: white;
+}
+
+.cart-toggle i {
+  font-size: 0.95rem;
+}
