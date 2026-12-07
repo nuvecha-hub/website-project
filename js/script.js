@@ -27,4 +27,14 @@ if (contactForm) {
     // Clear the form fields
     contactForm.reset();
   });
+  function handleSearch(event) {
+  event.preventDefault();
+
+  const searchInput = document.getElementById("navSearchInput");
+  const searchTerm = searchInput.value.trim();
+
+  if (!searchTerm) return;
+
+  window.location.href = "products.html?search=" + encodeURIComponent(searchTerm);
+}
 }
