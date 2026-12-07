@@ -24,14 +24,18 @@ if (contactForm) {
 }
 
 // Search from any page
-function handleSearch(event) {
-  event.preventDefault();
+const searchForm = document.querySelector(".search-bar");
 
-  const searchInput = document.getElementById("navSearchInput");
-  const searchTerm = searchInput.value.trim();
+if (searchForm) {
+  searchForm.addEventListener("submit", function(event) {
+    event.preventDefault();
 
-  if (!searchTerm) return;
+    const searchInput = document.getElementById("navSearchInput");
+    const searchTerm = searchInput.value.trim();
 
-  window.location.href =
-    "products.html?search=" + encodeURIComponent(searchTerm);
+    if (!searchTerm) return;
+
+    window.location.href =
+      "./products.html?search=" + encodeURIComponent(searchTerm);
+  });
 }
