@@ -36,6 +36,7 @@ if (searchQuery) {
 
 // ADD PRODUCTS TO CART DIRECTLY FROM CARDS
 
+
 document.querySelectorAll(".product-purchase").forEach(section => {
   const card = section.closest(".product-clickable");
   const sizeSelect = section.querySelector(".product-size");
@@ -45,8 +46,8 @@ document.querySelectorAll(".product-purchase").forEach(section => {
   addButton.addEventListener("click", () => {
     const selectedSize = sizeSelect.value;
 
-const priceKey = `price${selectedSize.charAt(0).toUpperCase()}${selectedSize.slice(1)}`;
-const selectedPrice = card.dataset[priceKey];
+    const priceKey = `price${selectedSize.charAt(0).toUpperCase()}${selectedSize.slice(1)}`;
+    const selectedPrice = card.dataset[priceKey];
 
     const cartItem = {
       name: card.dataset.title,
@@ -58,15 +59,25 @@ const selectedPrice = card.dataset[priceKey];
       localStorage.getItem("glowRecipeCart") || "[]"
     );
 
-    cart.push(cartItem);
+    const existingItem = cart.find(item =>
+      item.name === cartItem.name &&
+      item.size === cartItem.size
+    );
 
-localStorage.setItem("glowRecipeCart", JSON.stringify(cart));
+    if (existingItem) {
+      existingItem.quantity = (Number(existingItem.quantity) || 1) + 1;
+    } else {
+      cart.push({
+        ...cartItem,
+        quantity: 1
+      });
+    }
 
-// Notify the cart that a product has been added
-window.dispatchEvent(new Event("cartUpdated"));
+    localStorage.setItem("glowRecipeCart", JSON.stringify(cart));
+    window.dispatchEvent(new Event("cartUpdated"));
 
-message.textContent = "✓ Added to your bag!";
-addButton.textContent = "Added!";
+    message.textContent = "✓ Added to your bag!";
+    addButton.textContent = "Added!";
   });
 });
 
