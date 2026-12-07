@@ -1,38 +1,27 @@
-function submitContact(event) {
-  event.preventDefault(); // Prevents page reload
+// Select the contact form and message element
+const contactForm = document.getElementById("contactForm");
+const formMessage = document.getElementById("formMessage");
 
-  // Gather form data to send through EmailJS
-  const templateParams = {
-    from_name: document.getElementById("contactName").value,
-    from_email: document.getElementById("contactEmail").value,
-    subject: document.getElementById("contactSubject").value,
-    message: document.getElementById("contactMessage").value
-  };
+// Listen for form submission
+contactForm.addEventListener("submit", function(event) {
 
-  // Send email via EmailJS (replace with your Service ID and Template ID)
-  emailjs.send('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', templateParams)
-    .then(function(response) {
-       console.log('SUCCESS!', response.status, response.text);
-       
-       // Show the success feedback box
-       const feedbackBox = document.getElementById("contactFeedback");
-       if (feedbackBox) {
-         feedbackBox.innerHTML = `
-           <div style="display: flex; align-items: center; gap: 10px; color: #2e7d32; font-weight: 600;">
-             <i class="fas fa-check-circle" style="font-size: 1.2rem;"></i>
-             <span>Thank you! Your message has been sent successfully.</span>
-           </div>
-         `;
-         feedbackBox.style.display = "block";
-         feedbackBox.style.backgroundColor = "#e8f5e9";
-         feedbackBox.style.borderLeft = "4px solid #2e7d32";
-       }
+    // Prevent the page from refreshing
+    event.preventDefault();
 
-       // Reset the form fields
-       document.getElementById("contactForm").reset();
+    // Check whether all required fields are valid
+    if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+    }
 
-    }, function(error) {
-       console.log('FAILED...', error);
-       alert("Oops! Something went wrong, please try again.");
-    });
-}
+    // Get the user's name
+    const userName = document.getElementById("fullName").value.trim();
+
+    // Display a success message
+    formMessage.textContent =
+        `Thank you, ${userName}! Your message has been submitted successfully.`;
+
+    // Clear the form
+    contactForm.reset();
+
+});
