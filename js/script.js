@@ -22,3 +22,73 @@ if (contactForm) {
     contactForm.reset();
   });
 }
+// SHOPPING CART DISPLAY
+
+const cartToggle = document.getElementById("cartToggle");
+const cartPanel = document.getElementById("cartPanel");
+const closeCart = document.getElementById("closeCart");
+const cartItems = document.getElementById("cartItems");
+const cartCount = document.getElementById("cartCount");
+const cartTotal = document.getElementById("cartTotal");
+
+function updateCart() {
+  const cart = JSON.parse(
+    localStorage.getItem("glowRecipeCart") || "[]"
+  );
+
+  cartCount.textContent = cart.length;
+
+  cartItems.innerHTML = "";
+
+  let total = 0;
+
+  cart.forEach((item, index) => {
+    total += Number(item.price);
+
+    const itemElement = document.createElement("div");
+    itemElement.classList.add("cart-item");
+
+    itemElement.innerHTML = `
+      <div>
+        <strong>${item.name}</strong>
+        <p>${item.size} — $${item.price}</p>
+      </div>
+      <button type="button" class="remove-item" data-index="${index}">
+        Remove
+      </button>
+    `;
+
+    cartItems.appendChild(itemElement);
+  });
+
+  cartTotal.textContent = total.toFixed(2);
+}
+
+cartToggle.addEventListener("click", () => {
+  updateCart();
+  cartPanel.classList.add("open");
+});
+
+closeCart.addEventListener("click", () => {
+  cartPanel.classList.remove("open");
+});
+
+cartItems.addEventListener("click", event => {
+  if (event.target.classList.contains("remove-item")) {
+    const index = Number(event.target.dataset.index);
+
+    const cart = JSON.parse(
+      localStorage.getItem("glowRecipeCart") || "[]"
+    );
+
+    cart.splice(index, 1);
+
+    localStorage.setItem("glowRecipeCart", JSON.stringify(cart));
+
+    updateCart();
+  }
+});
+
+window.addEventListener("cartUpdated", updateCart);
+
+updateCart();
