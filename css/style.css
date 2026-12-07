@@ -628,3 +628,11 @@ footer {
 .product-images img.is-active {
   opacity: 1;
 }
+/* Contact Form Success Widget */
+.result-box {
+  display: none; /* Hidden until form is submitted */
+  margin-top: 1rem;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
