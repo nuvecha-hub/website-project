@@ -21,7 +21,9 @@ contactForm.addEventListener("submit", function(event) {
     formMessage.textContent =
         `Thank you, ${userName}! Your message has been submitted successfully.`;
 
+    // Make the success box visible
+    formMessage.style.display = "block";
+
     // Clear the form
     contactForm.reset();
-
 });
