@@ -1,9 +1,14 @@
 // PRODUCT SEARCH
 function handleSearch(event) {
-  event.preventDefault();
+  if (event) event.preventDefault();
 
   const searchInput = document.querySelector(".search-bar input");
-  const searchTerm = searchInput.value.toLowerCase().trim();
+  const searchTerm = searchInput ? searchInput.value.toLowerCase().trim() : "";
+
+  filterProducts(searchTerm);
+}
+
+function filterProducts(searchTerm) {
   const products = document.querySelectorAll(".product-clickable");
 
   products.forEach(product => {
@@ -15,6 +20,17 @@ function handleSearch(event) {
         ? ""
         : "none";
   });
+}
+
+// Read search query from URL
+const urlParams = new URLSearchParams(window.location.search);
+const searchQuery = urlParams.get("search");
+
+if (searchQuery) {
+  const searchInput = document.querySelector(".search-bar input");
+  if (searchInput) searchInput.value = searchQuery;
+
+  filterProducts(searchQuery.toLowerCase().trim());
 }
 
 
