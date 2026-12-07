@@ -633,8 +633,8 @@ footer {
   display: none; /* Hidden until form is submitted */
   margin-top: 1.5rem;
   padding: 1.2rem;
-  background-color: #FCE4EC; /* Soft light pink fill */
-  border-left: 4px solid #000000; /* Black accent bar */
+  background-color: #DDEBDD
+  border-left: 4px solid #52775A
   color: #000000;
   border-radius: 4px;
   font-size: 0.95rem;
