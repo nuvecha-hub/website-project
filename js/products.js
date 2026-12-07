@@ -45,8 +45,8 @@ document.querySelectorAll(".product-purchase").forEach(section => {
   addButton.addEventListener("click", () => {
     const selectedSize = sizeSelect.value;
 
-    const priceKey = `price-${selectedSize}`;
-    const selectedPrice = card.dataset[priceKey];
+const priceKey = `price${selectedSize.charAt(0).toUpperCase()}${selectedSize.slice(1)}`;
+const selectedPrice = card.dataset[priceKey];
 
     const cartItem = {
       name: card.dataset.title,
