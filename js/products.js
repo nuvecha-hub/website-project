@@ -60,10 +60,13 @@ document.querySelectorAll(".product-purchase").forEach(section => {
 
     cart.push(cartItem);
 
-    localStorage.setItem("glowRecipeCart", JSON.stringify(cart));
+localStorage.setItem("glowRecipeCart", JSON.stringify(cart));
 
-    message.textContent = "✓ Added to your bag!";
-    addButton.textContent = "Added!";
+// Notify the cart that a product has been added
+window.dispatchEvent(new Event("cartUpdated"));
+
+message.textContent = "✓ Added to your bag!";
+addButton.textContent = "Added!";
   });
 });
 
