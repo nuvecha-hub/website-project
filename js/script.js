@@ -22,20 +22,3 @@ if (contactForm) {
     contactForm.reset();
   });
 }
-
-// Search from any page
-const searchForm = document.querySelector(".search-bar");
-
-if (searchForm) {
-  searchForm.addEventListener("submit", function(event) {
-    event.preventDefault();
-
-    const searchInput = document.getElementById("navSearchInput");
-    const searchTerm = searchInput.value.trim();
-
-    if (!searchTerm) return;
-
-    window.location.href =
-      "./products.html?search=" + encodeURIComponent(searchTerm);
-  });
-}
