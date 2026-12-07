@@ -3,8 +3,8 @@ const contactForm = document.getElementById("contactForm");
 const formMessage = document.getElementById("formMessage");
 
 // Listen for form submission
-contactForm.addEventListener("submit", function(event) {
-
+if (contactForm) {
+  contactForm.addEventListener("submit", function(event) {
     // Prevent the page from refreshing
     event.preventDefault();
 
@@ -17,13 +17,14 @@ contactForm.addEventListener("submit", function(event) {
     // Get the user's name
     const userName = document.getElementById("fullName").value.trim();
 
-    // Display a success message
+    // Display a customized success message
     formMessage.textContent =
         `Thank you, ${userName}! Your message has been submitted successfully.`;
 
-    // Make the success box visible
+    // Make the success message box visible
     formMessage.style.display = "block";
 
-    // Clear the form
+    // Clear the form fields
     contactForm.reset();
-});
+  });
+}
