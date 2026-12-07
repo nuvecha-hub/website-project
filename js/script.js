@@ -1,3 +1,4 @@
+
 // Select the contact form and message element
 const contactForm = document.getElementById("contactForm");
 const formMessage = document.getElementById("formMessage");
@@ -18,7 +19,6 @@ if (contactForm) {
       `Thank you, ${userName}! Your message has been submitted successfully.`;
 
     formMessage.style.display = "block";
-
     contactForm.reset();
   });
 }
@@ -34,8 +34,4 @@ function handleSearch(event) {
 
   window.location.href =
     "products.html?search=" + encodeURIComponent(searchTerm);
-}
-
-  window.location.href = "products.html?search=" + encodeURIComponent(searchTerm);
-}
 }
