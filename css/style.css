@@ -631,8 +631,11 @@ footer {
 /* Contact Form Success Widget */
 .result-box {
   display: none; /* Hidden until form is submitted */
-  margin-top: 1rem;
-  padding: 12px 16px;
-  border-radius: 6px;
+  margin-top: 1.5rem;
+  padding: 1.2rem;
+  background-color: #FCE4EC; /* Soft light pink fill */
+  border-left: 4px solid #000000; /* Black accent bar */
+  color: #000000;
+  border-radius: 4px;
   font-size: 0.95rem;
 }
